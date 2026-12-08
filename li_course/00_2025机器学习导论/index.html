@@ -5526,16 +5526,18 @@
 - 物以类聚的世界
     - 建立详尽的点的graph
     - 两部分，是否连接以及距离，距离可能得自己进行定义，如何进行连接也需要自己进行定义
+    - 核心是彼此连接的点直接的距离应该尽可能的小，这是优化的方向。
 - 改了哪一个步骤？我要找什么
+    - 改了loss function的定义
     - Better Generalization，Not for Optimization</p>
 <p><img alt="非黑即白的世界" src="../../assets/images/lihongyi/29.png" /></p>
 <p><img alt="物以类聚的世界" src="../../assets/images/lihongyi/30.png" /></p>
 <p>Parameter Regularization
 - 也可以定义一些Loss是和训练资料没有关系，而只跟我们人类对于Parameter偏好有关的Loss
-- 简单的参数？希望参数越接近0越好，例如就可以使用<strong>参数的平方和</strong>。
-- 将原来参数弄得小一点点再进行更新的操作，叫做weight decay。所以和parameter regularization不同定义，但做的事情差不多。</p>
+- 尽可能选择简单的参数？希望参数越接近0越好，例如就可以使用<strong>参数的平方和</strong>。
+- 等价于将原来参数弄得小一点点再进行更新的操作，叫做weight decay。所以和parameter regularization不同定义，但做的事情差不多。</p>
 <p><img alt="选择一个函式" src="../../assets/images/lihongyi/31.png" /></p>
-<p>我们可能更加倾向于左边的更加简单，更加平缓的。</p>
+<p>我们可能更加倾向于左边的更加简单，更加平缓的，尽管这两个函式都拟合了所有资料。</p>
 <p><img alt="如何更新参数" src="../../assets/images/lihongyi/32.png" /></p>
 <p>其实还是差不多，只是多了一部分而已。整理以后可以想象成<span class="arithmatex">\(\theta\)</span>成了个系数例如0.99罢了。</p>
 <p><img alt="parameter regularization" src="../../assets/images/lihongyi/33.png" /></p>
